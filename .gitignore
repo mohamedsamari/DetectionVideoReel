@@ -1,0 +1,10 @@
+node_modules/
+uploads/
+*.pth
+*.pt
+*.mp4
+*.avi
+processed_data/
+dataset/
+__pycache__/
+*.pyc
